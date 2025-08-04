@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HTML5 assignment showcasing lists, tables, media, and forms with validation." />
+  <title>HTML5 Enhanced Content & Forms</title>
+</head>
+<body>
+  <header>
+    <h1>HTML5 Enhanced Content & Forms</h1>
+  </header>
+
+  <main><section>
+  <h2>My Favorite Hobbies</h2>
+  <ul>
+    <li>Reading novels</li>
+    <li>Thrifting vintage clothes</li>
+    <li>Practicing web design</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Weekly Schedule</h2>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Activity</th>
+        <th>Duration</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>Code practice</td>
+        <td>2 hours</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Coursework</td>
+        <td>3 hours</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Portfolio updates</td>
+        <td>2 hours</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Media Gallery</h2>
+  <figure>
+    <figure>
+  <img src="lulu.jpg" alt="A picture of me" width="300">
+  <figcaption>My personal photo</figcaption>
+</figure>
+
+
+  <figure>
+    <audio controls>
+      <source src="media/Alex Warren - Ordinary (Official Video)(MP3_160K).mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <figcaption>Background music I love</figcaption>
+  </figure>
+</section>
+
+    
+  </main><section>
+  <h2>Feedback Form</h2>
+  <form action="#" method="post" autocomplete="on">
+    <fieldset>
+      <legend>Personal Info</legend>
+
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required minlength="3" placeholder="e.g. Lydia Maturu"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required placeholder="e.g. name@example.com"><br><br>
+
+      <label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" min="18" max="100" required><br><br>
+
+    </fieldset>
+
+    <fieldset>
+      <legend>Preferences</legend>
+
+      <label for="interest">Which topic interests you most?</label><br>
+      <select id="interest" name="interest" required>
+        <option value="">--Select--</option>
+        <option value="html">HTML & Web Design</option>
+        <option value="fashion">Fashion</option>
+        <option value="data">Data Science</option>
+      </select><br><br>
+
+      <label for="feedback">Your Feedback:</label><br>
+      <textarea id="feedback" name="feedback" rows="4" cols="30" required></textarea><br><br>
+
+      <label>
+        <input type="checkbox" name="subscribe" value="yes" checked>
+        Subscribe to newsletter
+      </label><br><br>
+    </fieldset>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</section>
+
+
+  <footer>
+    <p>&copy; 2025 Lydia Maturu</p>
+  </footer>
+</body>
+</html>
